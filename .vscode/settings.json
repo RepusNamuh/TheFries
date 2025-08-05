@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "F:\\miniconda\\envs\\friesMaker\\python.exe",
+    "python.condaPath": "F:\\miniconda\\Scripts\\conda.exe",
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "python.analysis.autoImportCompletions": true
+}
